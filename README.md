@@ -1,5 +1,5 @@
 [![Last Updated](https://img.shields.io/github/last-commit/Malitha123/awesome-video-self-supervised-learning?color=blue\&label=Last%20Updated)](https://github.com/Malitha123/awesome-video-self-supervised-learning/commits/main)
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 544,215 | 🐛 103 | 📅 2026-09-02
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 544,771 | 🐛 103 | 📅 2026-09-02
 [![Our Paper](https://img.shields.io/badge/Our_Paper-blue)](https://www.preprints.org/manuscript/202408.0133/v1)
 [![Live Website](https://img.shields.io/badge/Live_Website-VideoSSL-blue)](https://malitha123.github.io/awesome-video-self-supervised-learning/)
 
@@ -75,6 +75,7 @@ Survey - https://dl.acm.org/doi/pdf/10.1145/3577925
   * [2018](#2018)
   * [2017](#2017)
   * [2016](#2016)
+  * [2015](#2015)
 
 <!--<p float="left">
   <img src="./media/new_graph.png"  /> 
@@ -112,6 +113,11 @@ Survey - https://dl.acm.org/doi/pdf/10.1145/3577925
   Fida Mohammad Thoker, Hazel Doughty, Piyush Bagad, Cees Snoek <br>
   [\[Paper\]](https://arxiv.org/pdf/2203.14221.pdf) [\[Github\]](https://github.com/fmthoker/SEVERE-BENCHMARK) ⭐ 26 | 🐛 0 | 🌐 Python | 📅 2023-08-31 [\[Page\]](https://bpiyush.github.io/SEVERE-website/)
 
+* **A Controlled Study of Self-Supervised Image and Video Pretraining under Limited Resources** (2026)<br>
+  *ECCV 2026 Workshop on Representation Learning with Very Limited Resources (LIMIT)* <br>
+  Brunó B. Englert, Gijs Dubbelman<br>
+  [\[Paper\]](https://arxiv.org/abs/2608.13183) [\[Code\]](https://github.com/tue-mps/vision-ssl-study) ⭐ 1 | 🐛 0 | 📅 2026-08-14
+
 * **How Effective are Self-Supervised Models for Contact Identification in Videos** (2024) <br>
   *arXiv preprint* <br>
   Malitha Gunawardhana, Limalka Sadith, Liel David, Daniel Harari, Muhammad Haris Khan <br>
@@ -139,7 +145,13 @@ Survey - https://dl.acm.org/doi/pdf/10.1145/3577925
 * **V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning** (2026)<br>
   *arXiv preprint* <br>
   Lorenzo Mur-Labadia, Matthew Muckley, Amir Bar, Mido Assran, Koustuv Sinha, Mike Rabbat, Yann LeCun, Nicolas Ballas, Adrien Bardes<br>
-  [\[Paper\]](https://arxiv.org/abs/2603.14482) [\[Code\]](https://github.com/facebookresearch/vjepa2) ⭐ 4,932 | 🐛 98 | 🌐 Python | 📅 2026-10-29
+  [\[Paper\]](https://arxiv.org/abs/2603.14482) [\[Code\]](https://github.com/facebookresearch/vjepa2) ⭐ 4,933 | 🐛 99 | 🌐 Python | 📅 2026-10-29
+
+* **InternVideo-Next: Towards World-Understanding Video Models** (2026)<br>
+  *CVPR 2026* <br>
+  Chenting Wang, Yuhan Zhu, Yicheng Xu, Jiange Yang, Lang Lin, Ziang Yan, Yali Wang, Yi Wang, Limin Wang<br>
+  Earlier preprint title: InternVideo-Next: Towards General Video Foundation Models without Video-Text Supervision (2025).<br>
+  [\[Paper\]](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_InternVideo-Next_Towards_World-Understanding_Video_Models_CVPR_2026_paper.html) [\[arXiv\]](https://arxiv.org/abs/2512.01342) [\[Code\]](https://github.com/OpenGVLab/InternVideo/tree/main/InternVideo-Next) ⭐ 2,421 | 🐛 149 | 🌐 Python | 📅 2026-07-02
 
 * **OneVision-Encoder: Codec-Aligned Sparsity as a Foundational Principle for Multimodal Intelligence** (2026)<br>
   *arXiv preprint* <br>
@@ -171,10 +183,35 @@ Survey - https://dl.acm.org/doi/pdf/10.1145/3577925
   Santosh Premi<br>
   [\[Paper\]](https://arxiv.org/abs/2605.17165) [\[Code\]](https://github.com/santoshpremi/Factorized-Latent-Dynamics-for-Video-JEPA-An-Empirical-Study-of-Auxiliary-Objectives) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-05-16
 
+* **TimeBridge: Self-Supervised Video Representation Learning via Start-End Joint Embedding and In-Between Frame Prediction** (2026)<br>
+  *CVPR 2026* <br>
+  Qin Wang, Abigail Morrison, Hanno Scharr, Kai Krajsek<br>
+  [\[Paper\]](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_TimeBridge_Self-Supervised_Video_Representation_Learning_via_Start-End_Joint_Embedding_and_CVPR_2026_paper.html) [\[Code\]](https://github.com/Heisen-Wang/timebridge) ⭐ 0 | 🐛 1 | 📅 2026-06-04 [\[Project Page\]](https://heisen-wang.github.io/timebridge.github.io/)
+
 * **Depth-Wise Representation Development Under Blockwise Self-Supervised Learning for Video Vision Transformers** (2026)<br>
   *arXiv preprint* <br>
   Jonas Römer, Timo Dickscheid<br>
   [\[Paper\]](https://arxiv.org/abs/2601.09040) [\[Code\]](https://github.com/JosRor/BWSSL-for-Video-ViTs) ⭐ 0 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2026-01-15
+
+* **ISTCLR: Improved sparse temporal contrastive learning for video representation** (2026)<br>
+  *Applied Soft Computing* <br>
+  Hussein Altabrawee, Mohd Halim Mohd Noor<br>
+  [\[Paper\]](https://doi.org/10.1016/j.asoc.2026.115434)
+
+* **Boosting representation diversity in video transformers via segmented contrastive masked autoencoders** (2026)<br>
+  *Neurocomputing* <br>
+  Yawei Feng, Lijun Guo, Guitao Yu, Rong Zhang, Jiangbo Qian, Chong Wang, Shangce Gao<br>
+  [\[Paper\]](https://doi.org/10.1016/j.neucom.2026.133058)
+
+* **Temporal-invariant video contrastive learning: A novel perspective from brain knowledge** (2026)<br>
+  *Pattern Recognition* <br>
+  Wei Lin, Changxing Jing, Xinghao Ding, Huanqiang Zeng<br>
+  [\[Paper\]](https://doi.org/10.1016/j.patcog.2025.112256)
+
+* **TRACE: Intervention-aware temporal representation learning for video understanding** (2026)<br>
+  *Machine Learning with Applications* <br>
+  Hassan Nazeer Chaudhry, Farzana Kulsoom, Syed Muhammad Mohsin, Sheraz Aslam, Nouman Ashraf<br>
+  [\[Paper\]](https://doi.org/10.1016/j.mlwa.2026.100976)
 
 * **PhiZero: A World Model Built Around Physical Language** (2026)<br>
   *arXiv preprint* <br>
@@ -251,7 +288,12 @@ Survey - https://dl.acm.org/doi/pdf/10.1145/3577925
 * **V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning** (2025)<br>
   *arXiv preprint* <br>
   Mido Assran, Adrien Bardes, David Fan, Quentin Garrido, Russell Howes, Mojtaba, Komeili, Matthew Muckley, Ammar Rizvi, Claire Roberts, Koustuv Sinha, Artem Zholus, Sergio Arnaud, Abha Gejji, Ada Martin, Francois Robert Hogan, Daniel Dugas, Piotr Bojanowski, Vasil Khalidov, Patrick Labatut, Francisco Massa, Marc Szafraniec, Kapil Krishnakumar, Yong Li, Xiaodong Ma, Sarath Chandar, Franziska Meier, Yann LeCun, Michael Rabbat, Nicolas Ballas ;<br>
-  [\[Paper\]](https://arxiv.org/abs/2506.09985) [\[Code\]](https://github.com/facebookresearch/vjepa2) ⭐ 4,932 | 🐛 98 | 🌐 Python | 📅 2026-10-29
+  [\[Paper\]](https://arxiv.org/abs/2506.09985) [\[Code\]](https://github.com/facebookresearch/vjepa2) ⭐ 4,933 | 🐛 99 | 🌐 Python | 📅 2026-10-29
+
+* **DisMo: Disentangled Motion Representations for Open-World Motion Transfer** (2025)<br>
+  *NeurIPS 2025* <br>
+  Thomas Ressler-Antal, Frank Fundel, Malek Ben Alaya, Stefan A. Baumann, Felix Krause, Ming Gui, Björn Ommer<br>
+  [\[Paper\]](https://arxiv.org/abs/2511.23428) [\[Code\]](https://github.com/CompVis/DisMo) ⭐ 38 | 🐛 2 | 🌐 Python | 📅 2025-12-14 [\[Project Page\]](https://compvis.github.io/DisMo/)
 
 * **SMILE: Infusing Spatial and Motion Semantics in Masked Video Learning** (2025)<br>
   *CVPR 2025* <br>
@@ -267,6 +309,16 @@ Survey - https://dl.acm.org/doi/pdf/10.1145/3577925
   *Pattern Recognition Letters 2025* <br>
   Jingwei Wu, Zhewei Huang, Chang Liu<br>
   [\[Paper\]](https://www.sciencedirect.com/science/article/pii/S0167865525001072) [\[Code\]](https://github.com/JingwWu/advise-video-ssl) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2025-01-27
+
+* **LayerLock: Non-collapsing Representation Learning with Progressive Freezing** (2025)<br>
+  *ICCV 2025* <br>
+  Goker Erdogan, Nikhil Parthasarathy, Catalin Ionescu, Drew A. Hudson, Alexander Lerchner, Andrew Zisserman, Mehdi S. M. Sajjadi, Joao Carreira<br>
+  [\[Paper\]](https://openaccess.thecvf.com/content/ICCV2025/html/Erdogan_LayerLock_Non-collapsing_Representation_Learning_with_Progressive_Freezing_ICCV_2025_paper.html) [\[arXiv\]](https://arxiv.org/abs/2509.10156)
+
+* **STCLR: Sparse Temporal Contrastive Learning for Video Representation** (2025)<br>
+  *Neurocomputing* <br>
+  Hussein Altabrawee, Mohd Halim Mohd Noor<br>
+  [\[Paper\]](https://doi.org/10.1016/j.neucom.2025.129694)
 
 * **Efficient VideoMAE via Temporal Progressive Training** (2025)<br>
   *CVPR Workshops 2025* <br>
@@ -420,6 +472,21 @@ Survey - https://dl.acm.org/doi/pdf/10.1145/3577925
 
 # *2024*
 
+* **Revisiting Feature Prediction for Learning Visual Representations from Video** (2024)<br>
+  *Transactions on Machine Learning Research (TMLR)* <br>
+  Adrien Bardes, Quentin Garrido, Jean Ponce, Xinlei Chen, Michael Rabbat, Yann LeCun, Mahmoud Assran, Nicolas Ballas<br>
+  [\[Paper\]](https://openreview.net/forum?id=QaCCuDfBk2) [\[arXiv\]](https://arxiv.org/abs/2404.08471) [\[Code\]](https://github.com/facebookresearch/jepa) ⭐ 4,214 | 🐛 63 | 🌐 Python | 📅 2025-02-27
+
+* **InternVideo2: Scaling Foundation Models for Multimodal Video Understanding** (2024)<br>
+  *ECCV 2024* <br>
+  Yi Wang, Kunchang Li, Xinhao Li, Jiashuo Yu, Yinan He, Chenting Wang, Guo Chen, Baoqi Pei, Ziang Yan, Rongkun Zheng, Jilan Xu, Zun Wang, Yansong Shi, Tianxiang Jiang, Songze Li, Hongjie Zhang, Yifei Huang, Yu Qiao, Yali Wang, Limin Wang<br>
+  [\[Paper\]](https://arxiv.org/abs/2403.15377) [\[Code\]](https://github.com/OpenGVLab/InternVideo/tree/main/InternVideo2) ⭐ 2,421 | 🐛 149 | 🌐 Python | 📅 2026-07-02
+
+* **VideoPrism: A Foundational Visual Encoder for Video Understanding** (2024)<br>
+  *ICML 2024* <br>
+  Long Zhao, Nitesh B. Gundavarapu, Liangzhe Yuan, Hao Zhou, Shen Yan, Jennifer J. Sun, Luke Friedman, Rui Qian, Tobias Weyand, Yue Zhao, Rachel Hornung, Florian Schroff, Ming-Hsuan Yang, David A. Ross, Huisheng Wang, Hartwig Adam, Mikhail Sirotenko, Ting Liu, Boqing Gong<br>
+  [\[Paper\]](https://arxiv.org/abs/2402.13217) [\[Code\]](https://github.com/google-deepmind/videoprism) ⭐ 404 | 🐛 12 | 🌐 Python | 📅 2026-11-04
+
 * **MAR: Masked Autoencoders for Efficient Action Recognition** (2024)<br>
   *IEEE Transactions on Multimedia 2024* <br>
   Zhiwu Qing, Shiwei Zhang, Ziyuan Huang, Xiang Wang, Yuehuan Wang, Yiliang Lv, Changxin Gao, Nong Sang<br>
@@ -460,10 +527,25 @@ Survey - https://dl.acm.org/doi/pdf/10.1145/3577925
   Jefferson Hernandez, Ruben Villegas, Vicente Ordonez;<br>
   [\[Paper\]](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/00629_ECCV_2024_paper.php) [\[Code\]](https://github.com/jeffhernandez1995/ViC-MAE) ⭐ 7 | 🐛 1 | 🌐 Python | 📅 2024-03-06
 
+* **Self-Supervised Video Representation Learning by Serial Restoration With Elastic Complexity** (2024)<br>
+  *IEEE Transactions on Multimedia* <br>
+  Ziyu Chen, Hanli Wang, Chang Wen Chen<br>
+  [\[Paper\]](https://doi.org/10.1109/TMM.2023.3293727) [\[Code\]](https://github.com/Tongji-MIC-Lab/SRSC) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2024-02-07
+
 * **Repeat and learn: Self-supervised visual representations learning by Repeated Scene Localization** (2024)<br>
   *Pattern Recognition 2024* <br>
   Yuanhang Zhang, Shuang Yang, Shiguang Shan, Xilin Chen;<br>
   [\[Paper\]](https://www.sciencedirect.com/science/article/pii/S0031320324005557) [\[Code\]](https://github.com/Hussein-A-Hassan/RSL-Pretext) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2024-05-08
+
+* **Unfolding Videos Dynamics via Taylor Expansion** (2024)<br>
+  *arXiv preprint* <br>
+  Siyi Chen, Minkyu Choi, Zesen Zhao, Kuan Han, Qing Qu, Zhongming Liu<br>
+  [\[Paper\]](https://arxiv.org/abs/2409.02371)
+
+* **Knowledge-guided pre-training and fine-tuning: Video representation learning for action recognition** (2024)<br>
+  *Neurocomputing* <br>
+  Guanhong Wang, Yang Zhou, Zhanhao He, Keyu Lu, Yang Feng, Zuozhu Liu, Gaoang Wang<br>
+  [\[Paper\]](https://doi.org/10.1016/j.neucom.2023.127136)
 
 * **Asymmetric Masked Distillation for Pre-Training Small Foundation Models** (2024)<br>
   *CVPR 2024* <br>
@@ -597,15 +679,30 @@ Survey - https://dl.acm.org/doi/pdf/10.1145/3577925
 
 # *2023*
 
+* **Hiera: A Hierarchical Vision Transformer without the Bells-and-Whistles** (2023)<br>
+  *ICML 2023* <br>
+  Chaitanya Ryali, Yuan-Ting Hu, Daniel Bolya, Chen Wei, Haoqi Fan, Po-Yao Huang, Vaibhav Aggarwal, Arkabandhu Chowdhury, Omid Poursaeed, Judy Hoffman, Jitendra Malik, Yanghao Li, Christoph Feichtenhofer<br>
+  [\[Paper\]](https://proceedings.mlr.press/v202/ryali23a.html) [\[arXiv\]](https://arxiv.org/abs/2306.00989) [\[Code\]](https://github.com/facebookresearch/hiera) ⭐ 1,078 | 🐛 31 | 🌐 Python | 📅 2024-03-02
+
 * **OmniMAE: Single Model Masked Pretraining on Images and Videos** (2023)<br>
   *CVPR 2023* <br>
   Rohit Girdhar, Alaaeldin El-Nouby, Mannat Singh,Kalyan Vasudev Alwala, Armand Joulin , Ishan Misra<br>
   [\[Paper\]](https://openaccess.thecvf.com/content/CVPR2023/html/Girdhar_OmniMAE_Single_Model_Masked_Pretraining_on_Images_and_Videos_CVPR_2023_paper.html) [\[Code\]](https://github.com/facebookresearch/omnivore) ⚠️ Archived
 
+* **Learning Video Representations from Large Language Models** (2023)<br>
+  *CVPR 2023* <br>
+  Yue Zhao, Ishan Misra, Philipp Krähenbühl, Rohit Girdhar<br>
+  [\[Paper\]](https://openaccess.thecvf.com/content/CVPR2023/html/Zhao_Learning_Video_Representations_From_Large_Language_Models_CVPR_2023_paper.html) [\[arXiv\]](https://arxiv.org/abs/2212.04501) [\[Code\]](https://github.com/facebookresearch/LaViLa) ⚠️ Archived [\[Project Page\]](https://facebookresearch.github.io/LaViLa/)
+
 * **Masked Video Distillation: Rethinking Masked Feature Modeling for Self-supervised Video Representation Learning** (2023)<br>
   *CVPR 2023* <br>
   Rui Wang, Dongdong Chen, Zuxuan Wu, Yinpeng Chen, Xiyang Dai, Mengchen Liu, Lu Yuan, Yu-Gang Jiang<br>
   [\[Paper\]](https://openaccess.thecvf.com/content/CVPR2023/html/Wang_Masked_Video_Distillation_Rethinking_Masked_Feature_Modeling_for_Self-Supervised_Video_Representation_CVPR_2023_paper.html) [\[Code\]](https://github.com/ruiwang2021/mvd) ⭐ 138 | 🐛 3 | 🌐 Python | 📅 2023-05-21
+
+* **EgoVLPv2: Egocentric Video-Language Pre-training with Fusion in the Backbone** (2023)<br>
+  *ICCV 2023* <br>
+  Shraman Pramanick, Yale Song, Sayan Nag, Kevin Qinghong Lin, Hardik Shah, Mike Zheng Shou, Rama Chellappa, Pengchuan Zhang<br>
+  [\[Paper\]](https://arxiv.org/abs/2307.05463) [\[Code\]](https://github.com/facebookresearch/EgoVLPv2) ⚠️ Archived [\[Project Page\]](https://shramanpramanick.github.io/EgoVLPv2/)
 
 * **Video Test-Time Adaptation for Action Recognition** (2023)<br>
   *CVPR 2023* <br>
@@ -632,6 +729,11 @@ Survey - https://dl.acm.org/doi/pdf/10.1145/3577925
   Ishan Rajendrakumar Dave, Mamshad Nayeem Rizve, Chen Chen, Mubarak Shah<br>
   [\[Paper\]](https://openaccess.thecvf.com/content/CVPR2023/html/Dave_TimeBalance_Temporally-Invariant_and_Temporally-Distinctive_Video_Representations_for_Semi-Supervised_Action_Recognition_CVPR_2023_paper.html) [\[Code\]](https://github.com/DAVEISHAN/TimeBalance) ⭐ 10 | 🐛 3 | 🌐 Python | 📅 2023-07-17 [\[Project Page\]](https://daveishan.github.io/timebalance_webpage/)
 
+* **MOFO: MOtion FOcused Self-Supervision for Video Understanding** (2023)<br>
+  *NeurIPS 2023 Workshop on Self-Supervised Learning: Theory and Practice* <br>
+  Mona Ahmadian, Frank Guerin, Andrew Gilbert<br>
+  [\[Paper\]](https://arxiv.org/abs/2308.12447) [\[Code\]](https://github.com/Moohnai/MOFO) ⭐ 8 | 🐛 2 | 🌐 Python | 📅 2023-12-04 [\[Project Page\]](https://andrewjohngilbert.github.io/mofo/)
+
 * **HomE: Homography-Equivariant Video Representation Learning** (2023)<br>
   *arXiv / Preprint* <br>
   Anirudh Sriram, Adrien Gaidon, Jiajun Wu, Juan Carlos Niebles, Li Fei-Fei, and Ehsan Adeli<br>
@@ -641,6 +743,11 @@ Survey - https://dl.acm.org/doi/pdf/10.1145/3577925
   *IEEE Transactions on Neural Networks and Learning Systems 2023* <br>
   Chang Liu, Yuan Yao, Dezhao Luo, Yu Zhou, Qixiang Ye<br>
   [\[Paper\]](https://ieeexplore.ieee.org/document/9745754) [\[Code\]](https://github.com/yuanyao366/SMP) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2022-01-21
+
+* **Audiovisual Masked Autoencoders** (2023)<br>
+  *ICCV 2023* <br>
+  Mariana-Iuliana Georgescu, Eduardo Fonseca, Radu Tudor Ionescu, Mario Lucic, Cordelia Schmid, Anurag Arnab<br>
+  [\[Paper\]](https://openaccess.thecvf.com/content/ICCV2023/html/Georgescu_Audiovisual_Masked_Autoencoders_ICCV_2023_paper.html) [\[arXiv\]](https://arxiv.org/abs/2212.05922)
 
 * **Self-supervised object-centric learning for videos** (2023)<br>
   *NeurIPS 2023* <br>
@@ -872,12 +979,12 @@ Survey - https://dl.acm.org/doi/pdf/10.1145/3577925
 * **Contextualized spatio-temporal contrastive learning with self-supervision** (2022)<br>
   *CVPR 2022* <br>
   Liangzhe Yuan, Rui Qian, Yin Cui, Boqing Gong,Florian Schroff,Ming-Hsuan Yang, Hartwig Adam, Ting Liu<br>
-  [\[Paper\]](https://openaccess.thecvf.com/content/CVPR2022/html/Yuan_Contextualized_Spatio-Temporal_Contrastive_Learning_With_Self-Supervision_CVPR_2022_paper.html) [\[Code\]](https://github.com/tensorflow/models/tree/master/official/projects/const_cl) ⭐ 77,634 | 🐛 1,271 | 🌐 Python | 📅 2026-11-16
+  [\[Paper\]](https://openaccess.thecvf.com/content/CVPR2022/html/Yuan_Contextualized_Spatio-Temporal_Contrastive_Learning_With_Self-Supervision_CVPR_2022_paper.html) [\[Code\]](https://github.com/tensorflow/models/tree/master/official/projects/const_cl) ⭐ 77,633 | 🐛 1,271 | 🌐 Python | 📅 2026-11-16
 
 * **On temporal granularity in self-supervised video representation learning** (2022)<br>
   *BMVC 2022* <br>
   Rui Qian, Yeqing Li, Liangzhe Yuan, Boqing Gong, Ting Liu, Matthew Brown, Serge Belongie, Ming-Hsuan Yang, Hartwig Adam, and Yin Cui<br>
-  [\[Paper\]](https://bmvc2022.mpi-inf.mpg.de/541/) [\[Code\]](https://github.com/tensorflow/models/tree/master/official/) ⭐ 77,634 | 🐛 1,271 | 🌐 Python | 📅 2026-11-16
+  [\[Paper\]](https://bmvc2022.mpi-inf.mpg.de/541/) [\[Code\]](https://github.com/tensorflow/models/tree/master/official/) ⭐ 77,633 | 🐛 1,271 | 🌐 Python | 📅 2026-11-16
 
 * **InternVideo: General Video Foundation Models via Generative and Discriminative Learning** (2022)<br>
   *arXiv / Preprint* <br>
@@ -888,6 +995,11 @@ Survey - https://dl.acm.org/doi/pdf/10.1145/3577925
   *NeurIPS 2022* <br>
   Zhan Tong, Yibing Song, Jue Wang, Limin Wang<br>
   [\[Paper\]](https://proceedings.neurips.cc/paper_files/paper/2022/hash/416f9cb3276121c42eebb86352a4354a-Abstract-Conference.html) [\[Code\]](https://github.com/MCG-NJU/VideoMAE) ⭐ 1,820 | 🐛 52 | 🌐 Python | 📅 2023-12-08
+
+* **Egocentric Video-Language Pretraining** (2022)<br>
+  *NeurIPS 2022* <br>
+  Kevin Qinghong Lin, Alex Jinpeng Wang, Mattia Soldan, Michael Wray, Rui Yan, Eric Zhongcong Xu, Difei Gao, Rongcheng Tu, Wenzhe Zhao, Weijie Kong, Chengfei Cai, Hongfa Wang, Dima Damen, Bernard Ghanem, Wei Liu, Mike Zheng Shou<br>
+  [\[Paper\]](https://proceedings.neurips.cc/paper_files/paper/2022/hash/31fb284a0aaaad837d2930a610cd5e50-Abstract-Conference.html) [\[arXiv\]](https://arxiv.org/abs/2206.01670) [\[Code\]](https://github.com/showlab/EgoVLP) ⭐ 263 | 🐛 6 | 🌐 Python | 📅 2024-05-09
 
 * **Frame-wise Action Representations for Long Videos via Sequence Contrastive Learning** (2022)<br>
   *CVPR 2022* <br>
@@ -938,6 +1050,12 @@ Survey - https://dl.acm.org/doi/pdf/10.1145/3577925
   *AAAI 2022* <br>
   Yujia Zhang, Lai-Man Po, Xuyuan Xu, Mengyang Liu, Yexin Wang, Weifeng Ou, Yuzhi Zhao, Wing-Yin Yu<br>
   [\[Paper\]](https://ojs.aaai.org/index.php/AAAI/article/view/20248) [\[Code\]](https://github.com/KT27-A/CSTP) ⭐ 10 | 🐛 1 | 🌐 Python | 📅 2022-05-05
+
+* **MaCLR: Motion-aware Contrastive Learning of Representations for Videos** (2022)<br>
+  *ECCV 2022* <br>
+  Fanyi Xiao, Joseph Tighe, Davide Modolo<br>
+  Earlier preprint title: MoDist: Motion Distillation for Self-Supervised Video Representation Learning (2021).<br>
+  [\[Paper\]](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/6218_ECCV_2022_paper.php) [\[arXiv\]](https://arxiv.org/abs/2106.09703) [\[Code\]](https://github.com/amazon-science/self-supervised-maclr) ⭐ 8 | 🐛 1 | 🌐 Python | 📅 2022-07-20
 
 * **Suppressing Static Visual Cues via Normalizing Flows for Self-Supervised Video Representation Learning** (2022)<br>
   *AAAI 2022* <br>
@@ -1154,12 +1272,12 @@ Survey - https://dl.acm.org/doi/pdf/10.1145/3577925
 * **Spatiotemporal contrastive video representation learning** (2021)<br>
   *CVPR 2021* <br>
   Rui Qian, Tianjian Meng, Boqing Gong, Ming-Hsuan Yang, Huisheng Wang, Serge Belongie, Yin Cui<br>
-  [\[Paper\]](https://openaccess.thecvf.com/content/CVPR2021/html/Qian_Spatio-Temporal_Contrastive_Video_Representation_Learning_CVPR_2021_paper.html) [\[Code\]](https://github.com/tensorflow/models/tree/master/official/) ⭐ 77,634 | 🐛 1,271 | 🌐 Python | 📅 2026-11-16
+  [\[Paper\]](https://openaccess.thecvf.com/content/CVPR2021/html/Qian_Spatio-Temporal_Contrastive_Video_Representation_Learning_CVPR_2021_paper.html) [\[Code\]](https://github.com/tensorflow/models/tree/master/official/) ⭐ 77,633 | 🐛 1,271 | 🌐 Python | 📅 2026-11-16
 
 * **VATT: Transformers for multimodal self-supervised learning from raw video, audio and text** (2021)<br>
   *NeurIPS 2021* <br>
   Hassan Akbari, Liangzhe Yuan, Rui Qian, Wei-Hong Chuang, Shih-Fu Chang, Yin Cui, Boqing Gong<br>
-  [\[Paper\]](https://proceedings.neurips.cc/paper/2021/hash/cb3213ada48302953cb0f166464ab356-Abstract.html) [\[Code\]](https://github.com/google-research/google-research/tree/master/vatt) ⭐ 39,574 | 🐛 2,023 | 🌐 Jupyter Notebook | 📅 2026-11-27
+  [\[Paper\]](https://proceedings.neurips.cc/paper/2021/hash/cb3213ada48302953cb0f166464ab356-Abstract.html) [\[Code\]](https://github.com/google-research/google-research/tree/master/vatt) ⭐ 39,586 | 🐛 2,025 | 🌐 Jupyter Notebook | 📅 2026-11-27
 
 * **A large-scale study on unsupervised spatiotemporal representation learning** (2021)<br>
   *CVPR 2021* <br>
@@ -1295,11 +1413,6 @@ Survey - https://dl.acm.org/doi/pdf/10.1145/3577925
   *ICLR 2021* <br>
   Youngjae Yu, Sangho Lee, Gunhee Kim, Yale Song<br>
   [\[Paper\]](https://openreview.net/forum?id=jMPcEkJpdD)
-
-* **MoDist: Motion Distillation for Self-Supervised Video Representation Learning** (2021)<br>
-  *arXiv / Preprint* <br>
-  Fanyi Xiao, Joseph Tighe, Davide Modolo<br>
-  [\[Paper\]](https://arxiv.org/abs/2106.09703)
 
 * **Vi2CLR: Video and image for visual contrastive learning of representation** (2021)<br>
   *ICCV 2021* <br>
@@ -1537,6 +1650,11 @@ Survey - https://dl.acm.org/doi/pdf/10.1145/3577925
 
 # *2018*
 
+* **Audio-Visual Scene Analysis with Self-Supervised Multisensory Features** (2018)<br>
+  *ECCV 2018* <br>
+  Andrew Owens, Alexei A. Efros<br>
+  [\[Paper\]](https://openaccess.thecvf.com/content_ECCV_2018/html/Andrew_Owens_Audio-Visual_Scene_Analysis_ECCV_2018_paper.html) [\[Code\]](https://github.com/andrewowens/multisensory) ⭐ 225 | 🐛 34 | 🌐 Python | 📅 2019-07-17
+
 * **Geometry Guided Convolutional Neural Networks for Self-Supervised Video Representation Learning** (2018)<br>
   *CVPR 2018* <br>
   Chuang Gan, Boqing Gong, Kun Liu, Hao Su, Leonidas J. Guibas<br>
@@ -1551,11 +1669,6 @@ Survey - https://dl.acm.org/doi/pdf/10.1145/3577925
   *NeurIPS 2018* <br>
   Bruno Korbar, Du Tran, Lorenzo Torresani<br>
   [\[Paper\]](https://proceedings.neurips.cc/paper/2018/hash/c4616f5a24a66668f11ca4fa80525dc4-Abstract.html)
-
-* **Audio-Visual Scene Analysis with Self-Supervised Multisensory Features** (2018)<br>
-  *ECCV 2018* <br>
-  Andrew Owens, Alexei A. Efros<br>
-  [\[Paper\]](https://openaccess.thecvf.com/content_ECCV_2018/html/Andrew_Owens_Audio-Visual_Scene_Analysis_ECCV_2018_paper.html) [\[Code\]](https://github.com/andrewowens/multisensory) ⭐ 225 | 🐛 34 | 🌐 Python | 📅 2019-07-17
 
 * **Compressed Video Action Recognition** (2018)<br>
   *CVPR 2018* <br>
@@ -1591,6 +1704,13 @@ Survey - https://dl.acm.org/doi/pdf/10.1145/3577925
   Ishan Misra, C. Lawrence Zitnick, Martial Hebert<br>
   [\[Paper\]](https://link.springer.com/chapter/10.1007/978-3-319-46448-0_32)
 
+# *2015*
+
+* **Unsupervised Learning of Video Representations using LSTMs** (2015)<br>
+  *ICML 2015* <br>
+  Nitish Srivastava, Elman Mansimov, Ruslan Salakhutdinov<br>
+  [\[Paper\]](https://proceedings.mlr.press/v37/srivastava15.html) [\[arXiv\]](https://arxiv.org/abs/1502.04681) [\[Code\]](https://github.com/mansimov/unsupervised-videos) ⭐ 361 | 🐛 16 | 🌐 Cuda | 📅 2018-03-06 [\[Project Page\]](https://www.cs.toronto.edu/~nitish/unsupervised_video/)
+
 # Video SSL FAQ
 
 ## What is video self-supervised learning?
@@ -1611,4 +1731,4 @@ Major families include contrastive and non-contrastive representation learning, 
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
