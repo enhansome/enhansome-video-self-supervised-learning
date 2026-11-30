@@ -1,5 +1,5 @@
 [![Last Updated](https://img.shields.io/github/last-commit/Malitha123/awesome-video-self-supervised-learning?color=blue\&label=Last%20Updated)](https://github.com/Malitha123/awesome-video-self-supervised-learning/commits/main)
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 544,771 | 🐛 103 | 📅 2026-09-02
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 545,366 | 🐛 102 | 📅 2026-09-02
 [![Our Paper](https://img.shields.io/badge/Our_Paper-blue)](https://www.preprints.org/manuscript/202408.0133/v1)
 [![Live Website](https://img.shields.io/badge/Live_Website-VideoSSL-blue)](https://malitha123.github.io/awesome-video-self-supervised-learning/)
 
@@ -145,13 +145,13 @@ Survey - https://dl.acm.org/doi/pdf/10.1145/3577925
 * **V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning** (2026)<br>
   *arXiv preprint* <br>
   Lorenzo Mur-Labadia, Matthew Muckley, Amir Bar, Mido Assran, Koustuv Sinha, Mike Rabbat, Yann LeCun, Nicolas Ballas, Adrien Bardes<br>
-  [\[Paper\]](https://arxiv.org/abs/2603.14482) [\[Code\]](https://github.com/facebookresearch/vjepa2) ⭐ 4,933 | 🐛 99 | 🌐 Python | 📅 2026-10-29
+  [\[Paper\]](https://arxiv.org/abs/2603.14482) [\[Code\]](https://github.com/facebookresearch/vjepa2) ⭐ 4,937 | 🐛 99 | 🌐 Python | 📅 2026-10-29
 
 * **InternVideo-Next: Towards World-Understanding Video Models** (2026)<br>
   *CVPR 2026* <br>
   Chenting Wang, Yuhan Zhu, Yicheng Xu, Jiange Yang, Lang Lin, Ziang Yan, Yali Wang, Yi Wang, Limin Wang<br>
   Earlier preprint title: InternVideo-Next: Towards General Video Foundation Models without Video-Text Supervision (2025).<br>
-  [\[Paper\]](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_InternVideo-Next_Towards_World-Understanding_Video_Models_CVPR_2026_paper.html) [\[arXiv\]](https://arxiv.org/abs/2512.01342) [\[Code\]](https://github.com/OpenGVLab/InternVideo/tree/main/InternVideo-Next) ⭐ 2,421 | 🐛 149 | 🌐 Python | 📅 2026-07-02
+  [\[Paper\]](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_InternVideo-Next_Towards_World-Understanding_Video_Models_CVPR_2026_paper.html) [\[arXiv\]](https://arxiv.org/abs/2512.01342) [\[Code\]](https://github.com/OpenGVLab/InternVideo/tree/main/InternVideo-Next) ⭐ 2,422 | 🐛 149 | 🌐 Python | 📅 2026-07-02
 
 * **OneVision-Encoder: Codec-Aligned Sparsity as a Foundational Principle for Multimodal Intelligence** (2026)<br>
   *arXiv preprint* <br>
@@ -288,7 +288,7 @@ Survey - https://dl.acm.org/doi/pdf/10.1145/3577925
 * **V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning** (2025)<br>
   *arXiv preprint* <br>
   Mido Assran, Adrien Bardes, David Fan, Quentin Garrido, Russell Howes, Mojtaba, Komeili, Matthew Muckley, Ammar Rizvi, Claire Roberts, Koustuv Sinha, Artem Zholus, Sergio Arnaud, Abha Gejji, Ada Martin, Francois Robert Hogan, Daniel Dugas, Piotr Bojanowski, Vasil Khalidov, Patrick Labatut, Francisco Massa, Marc Szafraniec, Kapil Krishnakumar, Yong Li, Xiaodong Ma, Sarath Chandar, Franziska Meier, Yann LeCun, Michael Rabbat, Nicolas Ballas ;<br>
-  [\[Paper\]](https://arxiv.org/abs/2506.09985) [\[Code\]](https://github.com/facebookresearch/vjepa2) ⭐ 4,933 | 🐛 99 | 🌐 Python | 📅 2026-10-29
+  [\[Paper\]](https://arxiv.org/abs/2506.09985) [\[Code\]](https://github.com/facebookresearch/vjepa2) ⭐ 4,937 | 🐛 99 | 🌐 Python | 📅 2026-10-29
 
 * **DisMo: Disentangled Motion Representations for Open-World Motion Transfer** (2025)<br>
   *NeurIPS 2025* <br>
@@ -480,7 +480,7 @@ Survey - https://dl.acm.org/doi/pdf/10.1145/3577925
 * **InternVideo2: Scaling Foundation Models for Multimodal Video Understanding** (2024)<br>
   *ECCV 2024* <br>
   Yi Wang, Kunchang Li, Xinhao Li, Jiashuo Yu, Yinan He, Chenting Wang, Guo Chen, Baoqi Pei, Ziang Yan, Rongkun Zheng, Jilan Xu, Zun Wang, Yansong Shi, Tianxiang Jiang, Songze Li, Hongjie Zhang, Yifei Huang, Yu Qiao, Yali Wang, Limin Wang<br>
-  [\[Paper\]](https://arxiv.org/abs/2403.15377) [\[Code\]](https://github.com/OpenGVLab/InternVideo/tree/main/InternVideo2) ⭐ 2,421 | 🐛 149 | 🌐 Python | 📅 2026-07-02
+  [\[Paper\]](https://arxiv.org/abs/2403.15377) [\[Code\]](https://github.com/OpenGVLab/InternVideo/tree/main/InternVideo2) ⭐ 2,422 | 🐛 149 | 🌐 Python | 📅 2026-07-02
 
 * **VideoPrism: A Foundational Visual Encoder for Video Understanding** (2024)<br>
   *ICML 2024* <br>
@@ -979,22 +979,22 @@ Survey - https://dl.acm.org/doi/pdf/10.1145/3577925
 * **Contextualized spatio-temporal contrastive learning with self-supervision** (2022)<br>
   *CVPR 2022* <br>
   Liangzhe Yuan, Rui Qian, Yin Cui, Boqing Gong,Florian Schroff,Ming-Hsuan Yang, Hartwig Adam, Ting Liu<br>
-  [\[Paper\]](https://openaccess.thecvf.com/content/CVPR2022/html/Yuan_Contextualized_Spatio-Temporal_Contrastive_Learning_With_Self-Supervision_CVPR_2022_paper.html) [\[Code\]](https://github.com/tensorflow/models/tree/master/official/projects/const_cl) ⭐ 77,633 | 🐛 1,271 | 🌐 Python | 📅 2026-11-16
+  [\[Paper\]](https://openaccess.thecvf.com/content/CVPR2022/html/Yuan_Contextualized_Spatio-Temporal_Contrastive_Learning_With_Self-Supervision_CVPR_2022_paper.html) [\[Code\]](https://github.com/tensorflow/models/tree/master/official/projects/const_cl) ⭐ 77,632 | 🐛 1,271 | 🌐 Python | 📅 2026-11-16
 
 * **On temporal granularity in self-supervised video representation learning** (2022)<br>
   *BMVC 2022* <br>
   Rui Qian, Yeqing Li, Liangzhe Yuan, Boqing Gong, Ting Liu, Matthew Brown, Serge Belongie, Ming-Hsuan Yang, Hartwig Adam, and Yin Cui<br>
-  [\[Paper\]](https://bmvc2022.mpi-inf.mpg.de/541/) [\[Code\]](https://github.com/tensorflow/models/tree/master/official/) ⭐ 77,633 | 🐛 1,271 | 🌐 Python | 📅 2026-11-16
+  [\[Paper\]](https://bmvc2022.mpi-inf.mpg.de/541/) [\[Code\]](https://github.com/tensorflow/models/tree/master/official/) ⭐ 77,632 | 🐛 1,271 | 🌐 Python | 📅 2026-11-16
 
 * **InternVideo: General Video Foundation Models via Generative and Discriminative Learning** (2022)<br>
   *arXiv / Preprint* <br>
   Yi Wang, Kunchang Li, Yizhuo Li, Yinan He, Bingkun Huang, Zhiyu Zhao, Hongjie Zhang,Jilan Xu, Yi Liu, Zun Wang, Sen Xing, Guo Chen, Junting Pan, Jiashuo Yu,Yali Wang, Limin Wang, Yu Qiao<br>
-  [\[Paper\]](https://arxiv.org/abs/2212.03191) [\[Code\]](https://github.com/OpenGVLab/InternVideo) ⭐ 2,421 | 🐛 149 | 🌐 Python | 📅 2026-07-02
+  [\[Paper\]](https://arxiv.org/abs/2212.03191) [\[Code\]](https://github.com/OpenGVLab/InternVideo) ⭐ 2,422 | 🐛 149 | 🌐 Python | 📅 2026-07-02
 
 * **VideoMAE: Masked Autoencoders Are Data-Efficient Learners for Self-Supervised Video Pre-Training** (2022)<br>
   *NeurIPS 2022* <br>
   Zhan Tong, Yibing Song, Jue Wang, Limin Wang<br>
-  [\[Paper\]](https://proceedings.neurips.cc/paper_files/paper/2022/hash/416f9cb3276121c42eebb86352a4354a-Abstract-Conference.html) [\[Code\]](https://github.com/MCG-NJU/VideoMAE) ⭐ 1,820 | 🐛 52 | 🌐 Python | 📅 2023-12-08
+  [\[Paper\]](https://proceedings.neurips.cc/paper_files/paper/2022/hash/416f9cb3276121c42eebb86352a4354a-Abstract-Conference.html) [\[Code\]](https://github.com/MCG-NJU/VideoMAE) ⭐ 1,818 | 🐛 52 | 🌐 Python | 📅 2023-12-08
 
 * **Egocentric Video-Language Pretraining** (2022)<br>
   *NeurIPS 2022* <br>
@@ -1272,12 +1272,12 @@ Survey - https://dl.acm.org/doi/pdf/10.1145/3577925
 * **Spatiotemporal contrastive video representation learning** (2021)<br>
   *CVPR 2021* <br>
   Rui Qian, Tianjian Meng, Boqing Gong, Ming-Hsuan Yang, Huisheng Wang, Serge Belongie, Yin Cui<br>
-  [\[Paper\]](https://openaccess.thecvf.com/content/CVPR2021/html/Qian_Spatio-Temporal_Contrastive_Video_Representation_Learning_CVPR_2021_paper.html) [\[Code\]](https://github.com/tensorflow/models/tree/master/official/) ⭐ 77,633 | 🐛 1,271 | 🌐 Python | 📅 2026-11-16
+  [\[Paper\]](https://openaccess.thecvf.com/content/CVPR2021/html/Qian_Spatio-Temporal_Contrastive_Video_Representation_Learning_CVPR_2021_paper.html) [\[Code\]](https://github.com/tensorflow/models/tree/master/official/) ⭐ 77,632 | 🐛 1,271 | 🌐 Python | 📅 2026-11-16
 
 * **VATT: Transformers for multimodal self-supervised learning from raw video, audio and text** (2021)<br>
   *NeurIPS 2021* <br>
   Hassan Akbari, Liangzhe Yuan, Rui Qian, Wei-Hong Chuang, Shih-Fu Chang, Yin Cui, Boqing Gong<br>
-  [\[Paper\]](https://proceedings.neurips.cc/paper/2021/hash/cb3213ada48302953cb0f166464ab356-Abstract.html) [\[Code\]](https://github.com/google-research/google-research/tree/master/vatt) ⭐ 39,586 | 🐛 2,025 | 🌐 Jupyter Notebook | 📅 2026-11-27
+  [\[Paper\]](https://proceedings.neurips.cc/paper/2021/hash/cb3213ada48302953cb0f166464ab356-Abstract.html) [\[Code\]](https://github.com/google-research/google-research/tree/master/vatt) ⭐ 39,605 | 🐛 2,026 | 🌐 Jupyter Notebook | 📅 2026-11-30
 
 * **A large-scale study on unsupervised spatiotemporal representation learning** (2021)<br>
   *CVPR 2021* <br>
@@ -1731,4 +1731,4 @@ Major families include contrastive and non-contrastive representation learning, 
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
